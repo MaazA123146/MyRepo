@@ -1,0 +1,14 @@
+<%- include('partials/header') %>
+<main id="main" class="container dashboard">
+    <article class="card forecast-card about">
+        <h1>About the forecast</h1>
+        <p>Search for a town or city to view its current conditions, the next 12 hours and a seven-day outlook.</p>
+        <h2>Reading the forecast</h2>
+        <p>Times are local to the selected place. The daily outlook lists the low and high temperatures and the highest hourly chance of precipitation for that day. Wind and gusts are shown in miles per hour.</p>
+        <h2>Data sources</h2>
+        <p>Conditions and predictions come from the <a href="https://open-meteo.com/en/docs">Open-Meteo Forecast API</a>. Search results come from the <a href="https://open-meteo.com/en/docs/geocoding-api">Open-Meteo Geocoding API</a>, which uses GeoNames data.</p>
+        <p>Forecasts are model estimates. The <a href="/?sample=1">sample forecast</a> uses fixed example data for Aberdeen.</p>
+        <a href="/">Back to forecast</a>
+    </article>
+</main>
+<%- include('partials/footer') %>
