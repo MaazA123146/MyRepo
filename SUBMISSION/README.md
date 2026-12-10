@@ -11,7 +11,7 @@ CE2000 Dynamic Web Technologies coursework. Weather Window shows current conditi
    npm install
    npm start
    ```
-
+After running start open codio dynamic preview on port 8080
 ## Application structure
 
 | Part | Implementation |
