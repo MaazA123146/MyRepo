@@ -12,8 +12,6 @@ CE2000 Dynamic Web Technologies coursework. Weather Window shows current conditi
    npm start
    ```
 
-   Use Node.js 18 or newer. After running npm start open the codio dynamic preview on port 8080.
-
 ## Application structure
 
 | Part | Implementation |
